@@ -1,6 +1,6 @@
 {
-  "versionCode": 171,
-  "versionName": "2.160",
-  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.160.apk",
-  "notes": "Void/refund takes the payment back off its pledge; pledges list shows the schedule's real installment; donor search matches space-separated tokens and stays fast under RLS; charge dialog card fields on one row; bug report widget labels processor declines"
+  "versionCode": 172,
+  "versionName": "2.161",
+  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.161.apk",
+  "notes": "Print failures surface the native error right away instead of hanging"
 }
