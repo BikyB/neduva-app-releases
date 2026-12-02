@@ -1,6 +1,6 @@
 {
-  "versionCode": 172,
-  "versionName": "2.161",
-  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.161.apk",
-  "notes": "Print failures surface the native error right away instead of hanging"
+  "versionCode": 173,
+  "versionName": "2.162",
+  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.162.apk",
+  "notes": "Column filters: optional Any-row match mode"
 }
