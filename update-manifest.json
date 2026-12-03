@@ -1,6 +1,10 @@
 {
-  "versionCode": 173,
-  "versionName": "2.162",
-  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.162.apk",
-  "notes": "Column filters: optional Any-row match mode"
+  "versionCode": 174,
+  "versionName": "2.163",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.163.apk",
+  "notes": [
+    "Fixed recurring date skipping (e.g. 12/27) and schedule-money installment cap, projection divergence, skip cadence and monthly anchor math (#876)",
+    "Fixes across all document outputs: statement row page breaks and pagination",
+    "Invoice note styling polish"
+  ]
 }
