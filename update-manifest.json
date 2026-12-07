@@ -1,10 +1,11 @@
 {
-  "versionCode": 174,
-  "versionName": "2.163",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.163.apk",
+  "versionCode": 175,
+  "versionName": "2.164",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.164.apk",
   "notes": [
-    "Fixed recurring date skipping (e.g. 12/27) and schedule-money installment cap, projection divergence, skip cadence and monthly anchor math (#876)",
-    "Fixes across all document outputs: statement row page breaks and pagination",
-    "Invoice note styling polish"
+    "Recurring checkout payloads fixed (missing commas in public card checkout, donate modal, charge/schedule dialog)",
+    "Recurring schedules and safe templates fixed; Hebrew-month fallback and spacing corrections",
+    "Pledge invoice content stays below window-envelope addresses",
+    "Redesigned landing page, modern corporate look (#888)"
   ]
 }
