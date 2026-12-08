@@ -1,11 +1,12 @@
 {
-  "versionCode": 175,
-  "versionName": "2.164",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.164.apk",
+  "versionCode": 176,
+  "versionName": "2.165",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.165.apk",
   "notes": [
-    "Recurring checkout payloads fixed (missing commas in public card checkout, donate modal, charge/schedule dialog)",
-    "Recurring schedules and safe templates fixed; Hebrew-month fallback and spacing corrections",
-    "Pledge invoice content stays below window-envelope addresses",
-    "Redesigned landing page, modern corporate look (#888)"
+    "Redesigned with Midnight Navy and Ivory, lighter interface, gold logo preserved",
+    "Statement layouts: pledge | payment side by side, or by date, with a running balance (#911)",
+    "Recurring cycle bills and payment allocations separated; billing schedule and payment timeline unified",
+    "Reports: PDF export fixed, sort, download options and PDF in scheduled emails (#903)",
+    "Billing: plan details and upgrade/downgrade on Settings > Billing (#896), plan switch monthly/yearly (#901), stale-load guard on org switch (#898)"
   ]
 }
