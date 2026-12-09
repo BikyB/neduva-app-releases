@@ -1,12 +1,14 @@
 {
-  "versionCode": 176,
-  "versionName": "2.165",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.165.apk",
+  "versionCode": 177,
+  "versionName": "2.166",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.166.apk",
   "notes": [
-    "Redesigned with Midnight Navy and Ivory, lighter interface, gold logo preserved",
-    "Statement layouts: pledge | payment side by side, or by date, with a running balance (#911)",
-    "Recurring cycle bills and payment allocations separated; billing schedule and payment timeline unified",
-    "Reports: PDF export fixed, sort, download options and PDF in scheduled emails (#903)",
-    "Billing: plan details and upgrade/downgrade on Settings > Billing (#896), plan switch monthly/yearly (#901), stale-load guard on org switch (#898)"
+    "Charge dialog waits for the org processor before charging a card; remembered processor expires after 24h; donate calendar gated on the org processor (#900)",
+    "Donor page freeze fixed: stale body pointer-events cleared after a menu dialog closes (#893)",
+    "Pay-all button on single pledge pages, statement pay links, and a combined bill link for pledge editors (#924)",
+    "Mobile: full donor page with donations, pledges, schedules and activity, plus row actions on transactions, pledges, schedules and sponsorships (#926)",
+    "Light-theme consistency across dashboard and administration (#918)",
+    "Org inbox: New email compose alongside mail merge, threaded replies with safe Gmail threading headers, mail merge pagination and recipient validation fixes (#937)",
+    "Series-scoped advance credit carries forward automatically (#936); credited payment deletion guarded in the database (#934)"
   ]
 }
