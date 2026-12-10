@@ -1,14 +1,11 @@
 {
-  "versionCode": 177,
-  "versionName": "2.166",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.166.apk",
+  "versionCode": 178,
+  "versionName": "2.167",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.167.apk",
   "notes": [
-    "Charge dialog waits for the org processor before charging a card; remembered processor expires after 24h; donate calendar gated on the org processor (#900)",
-    "Donor page freeze fixed: stale body pointer-events cleared after a menu dialog closes (#893)",
-    "Pay-all button on single pledge pages, statement pay links, and a combined bill link for pledge editors (#924)",
-    "Mobile: full donor page with donations, pledges, schedules and activity, plus row actions on transactions, pledges, schedules and sponsorships (#926)",
-    "Light-theme consistency across dashboard and administration (#918)",
-    "Org inbox: New email compose alongside mail merge, threaded replies with safe Gmail threading headers, mail merge pagination and recipient validation fixes (#937)",
-    "Series-scoped advance credit carries forward automatically (#936); credited payment deletion guarded in the database (#934)"
+    "Recurring collections are reserved across the dashboard, checkout and scheduled card processing so double charges cannot happen (#941)",
+    "Billed pledges: the Pledges list shows recurring installments only after billing (#954)",
+    "Public calendar page fixed and redesigned (#945); sponsorship day payment rules added",
+    "Mobile Edit crash fixed (nested router), refund and payment linking type errors cleared"
   ]
 }
