@@ -1,15 +1,10 @@
 {
-  "versionCode": 179,
-  "versionName": "2.168",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.168.apk",
+  "versionCode": 180,
+  "versionName": "2.169",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.169.apk",
   "notes": [
-    "Calendar basket: sponsors can pick several dedications into one basket, a general donation line, and checkout with editable dates; receipts list every sponsorship the one charge paid",
-    "Public calendar rounds 4 to 9: per-link recurring/ACH payment options, public dedication text, a year of past days, split per calendar link, today button always visible, dashboard calendar switched to the public design, holiday names without nikud",
-    "Calendar links: Yiddish texts, rule switches in Donation Pages, the dedication box renamed to hazkara with a multi-line text field, duplicate price-lock switch removed",
-    "Sponsorships: location picker with a Location column and filter (#961); the transaction foreign key dropped to stop blocked edits (#973)",
-    "Excel and PDF export on Donors, Transactions, Pledges, Schedules and Sponsorships lists (#959)",
-    "Mobile: full sponsorship edit and edit panels no longer hide Save under the tab bar (#951)",
-    "Invite by email now sends through the app mail and shows failures (#940); MDM work-profile enrollment link (#957)",
-    "Reports: date-ranged schedules show total minus in-range charges (#968) and read charged money under the Donary receipt id (#976); table column headers freeze while scrolling (#980)"
+    "Unified billed pledge balances: statement links, reminders and schedule reports all use one billed balance; reports filter before paging and payment selection (#993)",
+    "Individual invoices and payment requests are protected; old advance links are marked and page payment choices are reconciled",
+    "Enriched donor tables: a unified donor record table across dashboard lists, refreshed donor detail page and faster bulk fetching"
   ]
 }
