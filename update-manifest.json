@@ -1,13 +1,14 @@
 {
-  "versionCode": 181,
-  "versionName": "2.170",
-  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.170.apk",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.170.apk",
-  "sha256": "deb6ea052f350efb82bf0d3c7f55310538dd0d25554a6d451e6b58d082457585",
+  "versionCode": 182,
+  "versionName": "2.171",
+  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.171.apk",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.171.apk",
+  "sha256": "b62d2510ae08cd5a8a0d72f3cbb9e066ec01ca4db44a2f73b42bab41f04554e9",
+  "keyChangedAt": 181,
   "notes": [
-    "IMPORTANT, one time only: this version is signed with a new key. Before updating, open the app and make sure everything is synced (no unsent transactions). Then uninstall the old Neduva app, install this version, and sign in again.",
-    "Built-in printer: prints through the device's own print service (Senraise H10S and similar), with the Bluetooth InnerPrinter and older paths kept as fallbacks",
-    "A Bluetooth printer picked in Settings now prints (it was refused as 'No printer selected')",
-    "Print errors say what was tried"
+    "If your app is version 2.169 or older: this update is signed with a new key. Before updating, open the app and make sure everything is synced (no unsent transactions). Then uninstall the old Neduva app, install this version, and sign in again. On 2.170 it installs over the app as usual.",
+    "New Transaction on mobile: tidier steps, receipts and custom fields in step 3, steadier keyboard",
+    "Receipt artwork (backgrounds, fonts) loads correctly in the app; an email stops with a clear message instead of going out without its artwork",
+    "Settings shows which print path the built-in printer uses"
   ]
 }
