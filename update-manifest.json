@@ -1,10 +1,13 @@
 {
-  "versionCode": 180,
-  "versionName": "2.169",
-  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.169.apk",
+  "versionCode": 181,
+  "versionName": "2.170",
+  "url": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.170.apk",
+  "apkUrl": "https://raw.githubusercontent.com/BikyB/neduva-app-releases/main/neduva-v2.170.apk",
+  "sha256": "deb6ea052f350efb82bf0d3c7f55310538dd0d25554a6d451e6b58d082457585",
   "notes": [
-    "Unified billed pledge balances: statement links, reminders and schedule reports all use one billed balance; reports filter before paging and payment selection (#993)",
-    "Individual invoices and payment requests are protected; old advance links are marked and page payment choices are reconciled",
-    "Enriched donor tables: a unified donor record table across dashboard lists, refreshed donor detail page and faster bulk fetching"
+    "IMPORTANT, one time only: this version is signed with a new key. Before updating, open the app and make sure everything is synced (no unsent transactions). Then uninstall the old Neduva app, install this version, and sign in again.",
+    "Built-in printer: prints through the device's own print service (Senraise H10S and similar), with the Bluetooth InnerPrinter and older paths kept as fallbacks",
+    "A Bluetooth printer picked in Settings now prints (it was refused as 'No printer selected')",
+    "Print errors say what was tried"
   ]
 }
